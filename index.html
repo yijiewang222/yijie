@@ -244,6 +244,90 @@ footer{background:var(--wm);padding:3rem 4rem;}
 @keyframes yw-pulse{0%,100%{r:6;opacity:0.35}50%{r:10;opacity:0.1}}
 .yw-route{stroke-dasharray:6 4;animation:yw-dash 2s linear infinite;}
 .yw-pulse{animation:yw-pulse 2s ease-in-out infinite;}
+
+@media(max-width:768px){
+  /* Opening page */
+  .op-wf{grid-template-columns:repeat(2,1fr);}
+  .op-col-off{transform:translateY(-30px);}
+  .op-title{font-size:clamp(32px,10vw,56px);}
+  .op-sub{font-size:13px;}
+  .op-motto{font-size:12px;}
+  .op-btn{padding:12px 28px;font-size:12px;}
+
+  /* Nav */
+  nav{padding:0.9rem 1.2rem;}
+  .nav-links{gap:1rem;}
+  .nav-links a{font-size:10px;}
+
+  /* Hero */
+  .hero{grid-template-columns:1fr;}
+  .hero-r{display:none;}
+  .hero-l{padding:2.5rem 1.5rem;min-height:auto;}
+  .hero-name{font-size:52px;}
+  .hero-title{font-size:13px;}
+
+  /* Currently */
+  .cur{padding:1rem 1.2rem;grid-template-columns:1fr;gap:0.8rem;}
+  .cur-items{gap:8px;}
+  .ci{padding:0.5rem 0.8rem;}
+  .ci-v{font-size:12px;}
+
+  /* Panels */
+  .panel{padding:1.8rem 1.2rem;}
+  .ph{font-size:22px;}
+
+  /* Story blocks */
+  .sb.ir,.sb.il{grid-template-columns:1fr;}
+  .sb.il .st{order:2;}
+  .sb.il .sw{order:1;}
+
+  /* Values row */
+  .vrow{grid-template-columns:repeat(2,1fr);}
+
+  /* Hobbies */
+  .hrow{grid-template-columns:repeat(2,1fr);}
+
+  /* Travel grid */
+  .tg-grid{columns:2;}
+
+  /* Achievements */
+  .three{grid-template-columns:1fr;}
+  .tl-item{gap:10px;}
+
+  /* Resume */
+  .two{grid-template-columns:1fr;}
+  .ec{padding:1rem;}
+
+  /* Campus full-width */
+  div[style*="grid-template-columns:1fr 1fr"][style*="gap:1.5rem"]{grid-template-columns:1fr!important;}
+
+  /* Next */
+  .ngrid{grid-template-columns:1fr;}
+
+  /* Footer */
+  footer{padding:2rem 1.2rem;}
+  .fi{grid-template-columns:1fr;gap:1.5rem;}
+  .ftitle{font-size:28px;}
+  .crow{padding:0.8rem 1rem;}
+
+  /* RSM two-col */
+  .two[style]{grid-template-columns:1fr!important;}
+  div.two > div + div{margin-top:1rem;}
+
+  /* YouTube */
+  div[style*="max-width:480px"]{max-width:100%!important;}
+}
+
+@media(max-width:480px){
+  .op-wf{grid-template-columns:repeat(2,1fr);}
+  .hero-name{font-size:44px;}
+  .vrow{grid-template-columns:1fr;}
+  .hrow{grid-template-columns:1fr;}
+  .tg-grid{columns:1;}
+  nav{padding:0.8rem 1rem;}
+  .nav-links{gap:0.7rem;}
+}
+
 </style>
 </head>
 <body>
